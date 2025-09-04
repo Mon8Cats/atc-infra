@@ -1,0 +1,37 @@
+Naming convention
+main.tf
+variables.tf
+outputs.tf
+providers.tf
+versions.tf
+resource_type.tf
+network.tf
+instance.tf
+dev.tfvars
+prod.tfvars
+storage_acc.tf
+terraform.tfvars
+locals.tf  
+
+terraform variables: 
+    use "underscores"
+resource arguments (attributes): use "hyphens"
+
+
+## Terraform File and Directory Structure
+sto
+
+
+##
+terraform init
+terraform validate
+terraform plan
+terraform apply
+terraform destroy
+
+Downloading a service account key file?
+KEY_FILE = "my-sa-key.json"
+SERVICE_ACCOUNT_EMAIL = "my-service-account@my-project-id.iam.gserviceaccount.com"
+gcloud iam service-accounts key create "KEY_ILE" \
+    --iam-account="$SERVICE_ACCOUNT_EMAIL"
+
